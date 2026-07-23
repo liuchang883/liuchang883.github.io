@@ -1,5 +1,15 @@
 pubs:
 
+  - image: "images/publications/x1.png"
+    title: "HRIBench: Benchmarking Interaction-Centric Human-Robot Collaboration"
+    title_link: "https://arxiv.org/abs/2607.13056"
+    journal: "Under Review"
+    author_text: "**Chang Liu**, Jiawei Zhang, Tao Zhang, Ye Wang, Hongyu Zhou, Qin Jin"
+    year: 2026
+    links:
+      - name: "arXiv"
+        url: "https://arxiv.org/abs/2607.13056"
+
   - image: "images/publications/p6.png"
     title: "EmoDiffTalk: Emotion-aware Diffusion for Editable 3D Gaussian Talking Head"
     title_link: "https://arxiv.org/pdf/2512.05991"
