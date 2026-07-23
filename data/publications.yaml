@@ -1,5 +1,12 @@
 pubs:
-
+  - image: "images/publications/x2.png"
+    title: "Collaborative Resilience in Human–Robot Teams Under Performance Limitations"
+    title_link: ""
+    journal: "Under Review"
+    author_text: "Tao Zhang, Haixuan Yan, **Chang Liu**, Ye Wang, Qin Jin"
+    year: 2026
+    links: []
+    
   - image: "images/publications/x1.png"
     title: "HRIBench: Benchmarking Interaction-Centric Human-Robot Collaboration"
     title_link: "https://arxiv.org/abs/2607.13056"
