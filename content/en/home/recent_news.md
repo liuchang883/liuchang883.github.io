@@ -32,6 +32,6 @@ design:
 5. Our project on **Multi-Modal Driven 3D Emotional Digital Human** was approved by the **Beijing Natural Science Foundation (QRF)**.  RMB **50000** per year(**2025.6-2026.6**)
 6. **Our paper was accepted by CVPR2026(CCF-A)!**
 
-7. **[Our paper](https://arxiv.org/abs/2607.13056) was accepted at ICLR2027 (CCF-A)!**
+7. **Our paper was accepted at ICLR2027 (CCF-A)!**
 
-8. Our paper **Collaborative Resilience in Human–Robot Teams Under Performance Limitations** was accepted at **CHI2027 (CCF-A)**!
+8. **Our paper was accepted at CHI2027 (CCF-A)!**

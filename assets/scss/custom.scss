@@ -1,5 +1,6 @@
 // Override this file to add your own SCSS styling.
 
+$profile-gradient: linear-gradient(110deg, #5345ff, #8b31f6 30%, #ce23d5 58%, #ff358d 85%, #ff6d87);
 $text-primary-color: #b509ac;
 $border-color1: rgba(0,0,0,0.1);
 
@@ -17,8 +18,8 @@ body {
 .navbar {
   font-size: 1rem;
   box-shadow: unset;
-  border-bottom: 1px solid $border-color1;
-
+  border-bottom: 4px solid transparent;
+  border-image: $profile-gradient 1;
 
   .navbar-nav .nav-link.active {
      font-weight: 400 !important;
@@ -94,6 +95,32 @@ body {
 }
 
 
+
+#about .home-section-bg {
+  background:
+    radial-gradient(ellipse at top left, rgba(128, 72, 255, .15), transparent 62%),
+    radial-gradient(ellipse at top right, rgba(255, 55, 151, .14), transparent 60%);
+}
+
+#profile .avatar {
+  border: 4px solid transparent;
+  padding: 3px;
+  background: linear-gradient(white, white) padding-box, $profile-gradient border-box;
+}
+
+@supports (background-clip: text) or (-webkit-background-clip: text) {
+  .wg-about .about-name {
+    display: inline-block;
+    background: linear-gradient(110deg, #5d34eb, #aa20ce 50%, #e51676);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+
+    @media (forced-colors: active) {
+      color: CanvasText;
+    }
+  }
+}
 
 .wg-about{
 
