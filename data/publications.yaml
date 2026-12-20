@@ -21,7 +21,7 @@ pubs:
     title: "AutoRSR: Automated Real-to-Sim-to-Real Data Generation for Scalable Robot Learning"
     title_link: "https://arxiv.org/abs/2610.20336"
     journal: "arXiv preprint"
-    author_text: "Jiawei Zhang, **Chang Liu** (co-first author), Litao Deng, Tao Zhang, Qin Jin"
+    author_text: "Jiawei Zhang<sup>&#42;</sup>, **Chang Liu**<sup>&#42;</sup>, Litao Deng, Tao Zhang, Qin Jin"
     year: 2026
     links:
       - name: "arXiv"
@@ -33,7 +33,7 @@ pubs:
     title: "ST-AGS: Space-Time Anchored 4D Gaussian Splatting for Geometrically-Aligned Dynamic Scene Reconstruction"
     title_link: "https://shishenghuang.github.io/index/Papers/st-ags/main.pdf"
     journal: "TVCG, CCF-A, Under Review"
-    author_text: "Tianjiao Jing, **Chang Liu** (co-first author), Ziqi Xi, Shi-Sheng Huang, Jianwei Guo, Hongbo Fu"
+    author_text: "Tianjiao Jing<sup>&#42;</sup>, **Chang Liu**<sup>&#42;</sup>, Ziqi Xi, Shi-Sheng Huang, Jianwei Guo, Hongbo Fu"
     year: 2026
     links:
       - name: "PDF"
