@@ -20,7 +20,7 @@ pubs:
   - image: "images/publications/autorsr.png"
     title: "AutoRSR: Automated Real-to-Sim-to-Real Data Generation for Scalable Robot Learning"
     title_link: "https://arxiv.org/abs/2610.20336"
-    journal: "arXiv preprint"
+    journal: "Under Review"
     author_text: "Jiawei Zhang<sup>&#42;</sup>, **Chang Liu**<sup>&#42;</sup>, Litao Deng, Tao Zhang, Qin Jin"
     year: 2026
     links:

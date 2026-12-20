@@ -4,8 +4,9 @@ $text-primary-color: #b509ac;
 $border-color1: rgba(0,0,0,0.1);
 
 
-body, h1, h2, h3, h4, h5, h6 {
-  font-family: "Roboto", sans-serif;
+html, body, h1, h2, h3, h4, h5, h6,
+.navbar-light, .section-subheading, .tooltip, .popover {
+  font-family: "Times New Roman", Times, serif;
 }
 
 body {
@@ -65,6 +66,25 @@ body {
   }
 }
 
+
+@supports (mask-composite: exclude) {
+  .page-publication .btn-links .btn-outline-primary {
+    position: relative;
+    border-color: transparent;
+
+    &::before {
+      content: "";
+      position: absolute;
+      inset: -1px;
+      padding: 1px;
+      border-radius: inherit;
+      pointer-events: none;
+      background: linear-gradient(115deg, #20b9ef, #476af5 35%, #9662ee 60%, #fa5898 88%, #ff9977);
+      mask: linear-gradient(#fff, #fff) content-box, linear-gradient(#fff, #fff);
+      mask-composite: exclude;
+    }
+  }
+}
 
 .home-section {
   padding: 1rem 0;
