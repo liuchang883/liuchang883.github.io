@@ -30,7 +30,4 @@ design:
 
 - **2024.12-now**    Worked as an intern in **School of Artificial Intelligence, Beijing Normal University,advised by Prof. Huang ShiSheng**
 
-- **2026.9--**    PhD in **AIM3 Lab**, **Renmin University**,Studied with **Prof. Jinqin**
-
-
-
+- **2026.9–present**    PhD student in the [AIM3 Lab](https://www.ruc-aim3.com/) at **Renmin University of China**, advised by [Prof. Qin Jin](https://scholar.google.com/citations?hl=en&user=8UkYbCMAAAAJ).

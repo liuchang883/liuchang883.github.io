@@ -13,10 +13,10 @@ interests:
 
  
 organizations:
-- name: Renmin University
+- name: Renmin University of China
   url:  
   
-role: PhD in AIM3 Lab
+role: PhD Student, AIM3 Lab
 
 
 email: "18562103826@163.com"
@@ -57,8 +57,8 @@ title:
 
 Human-Computer Interaction & 3D Vision
 
-I am a final-year undergraduate student in Artificial Intelligence at Beijing Normal University, advised by Prof. **Huang ShiSheng**([Shi-Sheng Huang's Homepage](https://shishenghuang.github.io/index/)),with a research focus on **multimodal interaction and 3D vision reconstruction** . The work of me bridges human-centered computing and generative AI, particularly animation and digital human technologies.
+I am a PhD student in the [AIM3 Lab](https://www.ruc-aim3.com/) at **Renmin University of China**, advised by [Prof. Qin Jin](https://scholar.google.com/citations?hl=en&user=8UkYbCMAAAAJ). My research focuses on embodied AI, multimodal interaction, and 3D vision, with a particular interest in how people and robots work together.
 
-**In September 2026**, I will join the **AIM3 Lab**([AIM3 Lab](https://www.ruc-aim3.com/)) at **Renmin University** as a **Ph.D. candidate**,Studied with **Prof. Jinqin**([Qin Jin - Google Scholar](https://scholar.google.com/citations?hl=en&user=8UkYbCMAAAAJ)), advancing my research in intelligent multimodal systems and Embodied AI .
+I completed my undergraduate studies in Artificial Intelligence at **Beijing Normal University** in June 2026. There, I worked with [Prof. Shi-Sheng Huang](https://shishenghuang.github.io/index/) on 3D reconstruction and digital human animation.
 
-**Contact My Email:** lc826@mail.bnu.edu.cn or headcloud@163.com
+**Email:** [lc826@mail.bnu.edu.cn](mailto:lc826@mail.bnu.edu.cn) or [headcloud@163.com](mailto:headcloud@163.com)

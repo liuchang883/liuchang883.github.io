@@ -2,20 +2,32 @@ pubs:
   - image: "images/publications/x2.png"
     title: "Collaborative Resilience in Human–Robot Teams Under Performance Limitations"
     title_link: ""
-    journal: "Under Review"
+    journal: "CHI2027, CCF-A"
     author_text: "Tao Zhang, Haixuan Yan, **Chang Liu**, Ye Wang, Qin Jin"
     year: 2026
     links: []
     
   - image: "images/publications/x1.png"
-    title: "HRIBench: Benchmarking Interaction-Centric Human-Robot Collaboration"
+    title: "HRC-SimBench: Benchmarking Interaction-Centric Human-Robot Collaboration"
     title_link: "https://arxiv.org/abs/2607.13056"
-    journal: "Under Review"
+    journal: "ICLR2027, CCF-A"
     author_text: "**Chang Liu**, Jiawei Zhang, Tao Zhang, Ye Wang, Hongyu Zhou, Qin Jin"
     year: 2026
     links:
-      - name: "arXiv"
+      - name: "arXiv (HRIBench)"
         url: "https://arxiv.org/abs/2607.13056"
+
+  - image: "images/publications/autorsr.png"
+    title: "AutoRSR: Automated Real-to-Sim-to-Real Data Generation for Scalable Robot Learning"
+    title_link: "https://arxiv.org/abs/2610.20336"
+    journal: "arXiv preprint"
+    author_text: "Jiawei Zhang, **Chang Liu**, Litao Deng, Tao Zhang, Qin Jin"
+    year: 2026
+    links:
+      - name: "arXiv"
+        url: "https://arxiv.org/abs/2610.20336"
+      - name: "PDF"
+        url: "https://arxiv.org/pdf/2610.20336"
 
   - image: "images/publications/p6.png"
     title: "EmoDiffTalk: Emotion-aware Diffusion for Editable 3D Gaussian Talking Head"
